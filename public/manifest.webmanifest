@@ -1,0 +1,16 @@
+{
+  "name": "ConfigClarity",
+  "short_name": "ConfigClarity",
+  "description": "Quotation configuration software for makers of configurable machinery. It interprets customer requirements, proposes configurations grounded in approved product rules and highlights conflicts and missing accessories before an engineer approves the quote.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf6e4",
+  "theme_color": "#fbf6e4",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
